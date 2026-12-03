@@ -44,7 +44,7 @@
 	"prettier": "@sapphire/prettier-config",
 	"packageManager": "yarn@4.19.0",
 	"volta": {
-		"node": "24.22.3",
+		"node": "26.14.0",
 		"yarn": "4.19.0"
 	}
 }
